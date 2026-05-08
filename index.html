@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BarberMaxx — Tools for Barbers Who Take Their Work Seriously</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="colors_and_type.css" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ─────────── NAV ─────────── -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo"><img src="logo-barbermaxx.png" alt="BarberMaxx" /></a>
+  <ul class="nav-links">
+    <li><a href="#pain">Common Issues</a></li>
+    <li><a href="#authority">Our Approach</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#form-section">Get Help</a></li>
+  </ul>
+  <a href="#form-section" class="nav-cta">Find My Machine</a>
+</nav>
+
+<!-- ─────────── HERO ─────────── -->
+<section id="hero" data-screen-label="Hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Built around real barber problems</div>
+    <h1>
+      Your machine should help you cut <em>faster</em>, not fight against you.
+    </h1>
+    <p class="hero-sub">
+      If your clipper pulls hair, loses power, heats up, or makes finishing harder — the problem
+      may not be your technique. It may be the wrong tool for your work.
+    </p>
+    <div class="hero-actions">
+      <a href="#form-section" class="btn-primary">
+        Find My Machine
+        <span class="btn-arrow">→</span>
+      </a>
+      <a href="#pain" class="btn-ghost">See Common Issues</a>
+    </div>
+  </div>
+
+  <div class="hero-meta">
+    <div class="hero-meta-item">
+      <div class="hero-meta-num"><span>5</span> Categories</div>
+      <div class="hero-meta-label">Clippers · Trimmers · Shavers · Combos · Accessories</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── PAIN ─────────── -->
+<section id="pain" data-screen-label="Common Issues">
+  <div class="section-inner">
+    <div class="section-label">What we hear every week</div>
+    <h2 class="section-title">If your tool is fighting you, your <em>technique</em> isn't the problem.</h2>
+    <p class="section-body">
+      Most barbers blame themselves when a cut takes longer, looks uneven, or feels off.
+      Nine times out of ten, it's a tool mismatch — not a skill gap.
+    </p>
+
+    <div class="pain-grid">
+      <article class="pain-card reveal">
+        <div class="pain-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h6"/><path d="M15 12h6"/><path d="M12 3v6"/><path d="M12 15v6"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3 class="pain-title">Pulling Hair</h3>
+        <p class="pain-desc">Dull blades, wrong tension or a poorly matched motor pinch instead of cut. Clients flinch, you slow down.</p>
+        <div class="pain-impact">Usually <strong>blade pairing or motor torque</strong></div>
+      </article>
+
+      <article class="pain-card reveal">
+        <div class="pain-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+        </div>
+        <h3 class="pain-title">Weak Power</h3>
+        <p class="pain-desc">Bogs down on thick hair, stalls on dense beards. You compensate by going slow — and finishing suffers.</p>
+        <div class="pain-impact">Usually <strong>under-spec motor for the job</strong></div>
+      </article>
+
+      <article class="pain-card reveal">
+        <div class="pain-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4 4 0 1 0 5 0z"/></svg>
+        </div>
+        <h3 class="pain-title">Overheating</h3>
+        <p class="pain-desc">Hot housing forces breaks mid-service. Bad for the blade, bad for the client, bad for your day.</p>
+        <div class="pain-impact">Usually <strong>cooling design or duty cycle</strong></div>
+      </article>
+
+      <article class="pain-card reveal">
+        <div class="pain-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        </div>
+        <h3 class="pain-title">Poor Finishing</h3>
+        <p class="pain-desc">Clean fades need a tool that lays flat, sees the line, and zeros consistently. Compromise here shows.</p>
+        <div class="pain-impact">Usually <strong>wrong trimmer for line work</strong></div>
+      </article>
+
+      <article class="pain-card reveal">
+        <div class="pain-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+        </div>
+        <h3 class="pain-title">Wrong Tool</h3>
+        <p class="pain-desc">A great clipper is the wrong machine for detail. A great trimmer fails at bulk. Buying once isn't always buying right.</p>
+        <div class="pain-impact">Usually <strong>one tool, two jobs</strong></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── AUTHORITY ─────────── -->
+<section id="authority" data-screen-label="Authority">
+  <div class="section-inner">
+    <div class="authority-grid">
+      <div class="authority-visual reveal">
+        <img src="https://brmaxx.com/cdn/shop/files/DSC02081.jpg" alt="Professional barber working with BarberMaxx tools" loading="lazy" />
+        <div class="authority-tag">Built for the chair</div>
+      </div>
+
+      <div class="authority-text">
+        <div class="section-label">Who we are</div>
+        <h2 class="section-title">We help barbers pick the <em>right tool</em> — based on the work, not the trend.</h2>
+        <p class="section-body">
+          BarberMaxx exists because too many barbers buy machines based on hype, packaging, or what
+          someone else uses on Instagram. We work the other way: we start from your routine, your
+          hair types, your service mix — and match equipment to that.
+        </p>
+
+        <div class="authority-pillars">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <div class="pillar-text">
+              <strong>Specs that matter at the chair</strong>
+              <span>Motor type, blade pairing, runtime, weight balance — the variables that change how a cut actually feels.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <div class="pillar-text">
+              <strong>Honest fit, not upselling</strong>
+              <span>If a simpler machine fits your work better, that's what we'll point you to. Wrong tool is worse than less tool.</span>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <div class="pillar-text">
+              <strong>Tested on real services</strong>
+              <span>Bulk removal, blends, fades, line work, beards. Every tool we recommend earns its category.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── CATEGORIES ─────────── -->
+<section id="categories" data-screen-label="Categories">
+  <div class="section-inner">
+    <div class="section-label">What we cover</div>
+    <h2 class="section-title">Five categories. <em>Each one</em> picked for what it does best.</h2>
+    <p class="section-body">
+      We don't believe in a single "best machine." We believe in the right machine for the right
+      part of your service. Here's how we group them.
+    </p>
+
+    <div class="cat-grid">
+      <div class="cat-card reveal">
+        <div class="cat-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="13" height="6" rx="1"/><path d="M16 12h4"/><path d="M20 9v6"/><path d="M6 15v3"/><path d="M10 15v3"/></svg>
+        </div>
+        <div class="cat-name">Clippers</div>
+        <p class="cat-desc">Bulk removal, blends and shape. Where torque and blade speed do the heavy lifting.</p>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="cat-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="9" height="5" rx="1"/><path d="M15 10.5h4"/><path d="M19 8v5"/><path d="M9 13v4"/><path d="M12 13v4"/></svg>
+        </div>
+        <div class="cat-name">Trimmers</div>
+        <p class="cat-desc">Detail work, line-up, and zero-gap finishing. Precision over power.</p>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="cat-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="6"/><path d="M9 13h6"/><path d="M12 4v3"/></svg>
+        </div>
+        <div class="cat-name">Shavers</div>
+        <p class="cat-desc">Bald fades, head shaves, sensitive-skin closes — without burn or irritation.</p>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="cat-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="8" height="5" rx="1"/><rect x="13" y="13" width="8" height="5" rx="1"/><path d="M11 8.5h2"/><path d="M11 15.5h2"/></svg>
+        </div>
+        <div class="cat-name">Combos</div>
+        <p class="cat-desc">Matched clipper + trimmer pairs that share batteries, blades, and a workflow.</p>
+      </div>
+
+      <div class="cat-card reveal">
+        <div class="cat-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/><path d="m4.93 4.93 2.12 2.12"/><path d="m16.95 16.95 2.12 2.12"/><path d="m4.93 19.07 2.12-2.12"/><path d="m16.95 7.05 2.12-2.12"/></svg>
+        </div>
+        <div class="cat-name">Accessories</div>
+        <p class="cat-desc">Blades, guards, oils and replacement parts that keep your machines cutting like new.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── PRODUCTS ─────────── -->
+<section id="products" data-screen-label="Tools" style="display:none">
+  <div class="section-inner">
+    <div class="section-label">A few examples</div>
+    <h2 class="section-title">Different problems. <em>Different tools.</em></h2>
+    <p class="section-body">
+      Below are six machines from our shelf, grouped by what they're actually for.
+      No prices here — fit comes first.
+    </p>
+
+    <div class="products-grid">
+      <article class="product-card reveal">
+        <div class="product-img">
+          <span class="product-cat-badge">Clipper</span>
+          <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=800&auto=format&fit=crop&q=80" alt="Maxx Pro Clipper" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Maxx Pro Clipper</h3>
+          <div class="product-meta">
+            <div class="product-meta-row">
+              <div class="product-meta-label">Best for</div>
+              <div class="product-meta-value">Bulk removal, controlled blends, full-service days.</div>
+            </div>
+            <div class="product-meta-row">
+              <div class="product-meta-label">Solves</div>
+              <div class="product-meta-value">Bogging on thick hair, mid-service overheating.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-img">
+          <span class="product-cat-badge">Trimmer</span>
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&auto=format&fit=crop&q=80" alt="Maxx Edge Trimmer" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Maxx Edge Trimmer</h3>
+          <div class="product-meta">
+            <div class="product-meta-row">
+              <div class="product-meta-label">Best for</div>
+              <div class="product-meta-value">Line-up, beard sculpting, zero-gap detail work.</div>
+            </div>
+            <div class="product-meta-row">
+              <div class="product-meta-label">Solves</div>
+              <div class="product-meta-value">Soft lines, inconsistent finishing, line drift.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-img">
+          <span class="product-cat-badge">Shaver</span>
+          <img src="https://brmaxx.com/cdn/shop/files/DSC02048.jpg" alt="Maxx Glide Shaver" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Maxx Glide Shaver</h3>
+          <div class="product-meta">
+            <div class="product-meta-row">
+              <div class="product-meta-label">Best for</div>
+              <div class="product-meta-value">Bald fades, head shaves, sensitive-skin clients.</div>
+            </div>
+            <div class="product-meta-row">
+              <div class="product-meta-label">Solves</div>
+              <div class="product-meta-value">Razor burn, irritation, uneven closes.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-img">
+          <span class="product-cat-badge">Combo</span>
+          <img src="https://brmaxx.com/cdn/shop/files/DSC02108_eb9047b0-9f33-4813-b44f-1c48c1eafcb1.jpg" alt="Maxx Pro Duo" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Maxx Pro Duo</h3>
+          <div class="product-meta">
+            <div class="product-meta-row">
+              <div class="product-meta-label">Best for</div>
+              <div class="product-meta-value">Full-service barbers running clipper + trimmer all day.</div>
+            </div>
+            <div class="product-meta-row">
+              <div class="product-meta-label">Solves</div>
+              <div class="product-meta-value">Workflow drag, mismatched batteries, swapping blades.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-img">
+          <span class="product-cat-badge">Trimmer</span>
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=800&auto=format&fit=crop&q=80" alt="Maxx Slim Detailer" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Maxx Slim Detailer</h3>
+          <div class="product-meta">
+            <div class="product-meta-row">
+              <div class="product-meta-label">Best for</div>
+              <div class="product-meta-value">Tight detail in confined areas, design work, fine line.</div>
+            </div>
+            <div class="product-meta-row">
+              <div class="product-meta-label">Solves</div>
+              <div class="product-meta-value">Bulky housing blocking sightline on detail work.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal">
+        <div class="product-img">
+          <span class="product-cat-badge">Accessory</span>
+          <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?w=800&auto=format&fit=crop&q=80" alt="Maxx Blade Care Kit" loading="lazy" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-name">Maxx Blade Care Kit</h3>
+          <div class="product-meta">
+            <div class="product-meta-row">
+              <div class="product-meta-label">Best for</div>
+              <div class="product-meta-value">Keeping blades cutting like new across a heavy schedule.</div>
+            </div>
+            <div class="product-meta-row">
+              <div class="product-meta-label">Solves</div>
+              <div class="product-meta-value">Premature blade fatigue, pulling, dull finishing.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── BENEFITS ─────────── -->
+<section id="benefits" data-screen-label="Benefits">
+  <div class="section-inner">
+    <div class="section-label">What changes when the tool fits</div>
+    <h2 class="section-title">The right machine doesn't just <em>cut</em>. It changes your day.</h2>
+
+    <div class="benefits-grid">
+      <article class="benefit-card reveal">
+        <div class="benefit-num">01</div>
+        <div class="benefit-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3 class="benefit-title">Faster Workflow</h3>
+        <p class="benefit-desc">Less swapping, less compensating, less fighting the machine. More chairs per day.</p>
+      </article>
+
+      <article class="benefit-card reveal">
+        <div class="benefit-num">02</div>
+        <div class="benefit-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3 class="benefit-title">Cleaner Finishing</h3>
+        <p class="benefit-desc">Sharper lines, tighter blends, predictable zero-gap. Work that photographs well.</p>
+      </article>
+
+      <article class="benefit-card reveal">
+        <div class="benefit-num">03</div>
+        <div class="benefit-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="benefit-title">More Confidence</h3>
+        <p class="benefit-desc">When you trust your tool, you stop second-guessing your hand. Clients feel that.</p>
+      </article>
+
+      <article class="benefit-card reveal">
+        <div class="benefit-num">04</div>
+        <div class="benefit-icon">
+          <svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <h3 class="benefit-title">Better Client Experience</h3>
+        <p class="benefit-desc">No pulling, no overheating, no awkward pauses. Clients book the next cut before they leave.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── FORM ─────────── -->
+<section id="form-section" data-screen-label="Find My Machine">
+  <div class="section-inner">
+    <div class="form-grid">
+      <div class="form-side">
+        <div class="section-label">Get matched</div>
+        <h2 class="section-title">Tell us what you cut. <em>We'll point you</em> to the right machine.</h2>
+        <p class="section-body">
+          A short form. A real human reads it. We'll come back with one or two recommendations
+          based on what you actually do at the chair — not what's on sale.
+        </p>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Personalized recommendation, not a catalog dump.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>We tell you what NOT to buy too — and why.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>No pushy sales calls. WhatsApp or email — your choice.</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form-card" id="lead-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="full_name">Full Name <span class="req">*</span></label>
+          <input class="form-input" type="text" id="full_name" name="full_name" placeholder="Your full name" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group" style="margin: 0;">
+            <label class="form-label" for="email">Email <span class="req">*</span></label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group" style="margin: 0;">
+            <label class="form-label" for="phone">Phone / WhatsApp <span class="req">*</span></label>
+            <input class="form-input" type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Are you a barber? <span class="req">*</span></label>
+          <div class="form-radio-group">
+            <div class="form-radio">
+              <input type="radio" id="b-yes" name="is_barber" value="yes" required />
+              <label for="b-yes">Yes</label>
+            </div>
+            <div class="form-radio">
+              <input type="radio" id="b-no" name="is_barber" value="no" />
+              <label for="b-no">No</label>
+            </div>
+            <div class="form-radio">
+              <input type="radio" id="b-student" name="is_barber" value="student" />
+              <label for="b-student">In Training</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="problem">What problem are you trying to solve? <span class="req">*</span></label>
+          <textarea class="form-textarea" id="problem" name="problem" placeholder="e.g. My clipper bogs on thick hair and my fades are taking too long..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="state">State <span class="req">*</span></label>
+          <input class="form-input" type="text" id="state" name="state" placeholder="State / region" required />
+        </div>
+
+        <button type="submit" class="btn-primary form-submit">
+          Find My Machine <span class="btn-arrow">→</span>
+        </button>
+        <p class="form-microcopy">No pressure. Just better direction before you buy.</p>
+
+        <div class="form-success" id="form-success">
+          <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg>
+          <h3>Got it.</h3>
+          <p>We'll review what you sent and come back within one business day with a fit, not a pitch.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── FOOTER ─────────── -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand"><img src="logo-barbermaxx.png" alt="BarberMaxx" /></div>
+      <p class="footer-tag">Professional tools chosen by what you actually cut — not what's trending.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Categories</h5>
+      <a href="#categories">Clippers</a>
+      <a href="#categories">Trimmers</a>
+      <a href="#categories">Shavers</a>
+      <a href="#categories">Combos</a>
+      <a href="#categories">Accessories</a>
+    </div>
+    <div class="footer-col">
+      <h5>Brand</h5>
+      <a href="#authority">Our Approach</a>
+      <a href="#pain">Common Issues</a>
+    </div>
+    <div class="footer-col">
+      <h5>Talk to us</h5>
+      <a href="#form-section">Find My Machine</a>
+      <a href="mailto:hello@brmaxx.com">hello@brmaxx.com</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© BarberMaxx · BrMaxx. All rights reserved.</span>
+    <span>Built for working barbers.</span>
+  </div>
+</footer>
+
+<script>
+  // Sticky nav state
+  const nav = document.getElementById('nav');
+  const onScroll = () => {
+    if (window.scrollY > 24) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Form submit (mock)
+  const form = document.getElementById('lead-form');
+  const success = document.getElementById('form-success');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    // Hide all form children except success
+    Array.from(form.children).forEach(child => {
+      if (child.id !== 'form-success') child.style.display = 'none';
+    });
+    success.classList.add('show');
+  });
+</script>
+</body>
+</html>
